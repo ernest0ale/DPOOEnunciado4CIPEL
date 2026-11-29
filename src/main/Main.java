@@ -1,9 +1,9 @@
 package main;
 
+import interfaz.util.ManejadorErrores;
 import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
-import vista.ManejadorErrores;
-import vista.VentanaInicio;
+import interfaz.ventanas.VentanaInicio;
 
 public class Main {
 
