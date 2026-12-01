@@ -1,10 +1,9 @@
 package main;
 
+import interfaz.util.ManejadorErrores;
 import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
-import persistencia.PersistenciaTxt;
-import vista.ManejadorErrores;
-import vista.VentanaLogin;
+import interfaz.ventanas.VentanaInicio;
 
 public class Main {
 
@@ -21,8 +20,8 @@ public class Main {
             @Override
             public void run() {
                 try {
-                    PersistenciaTxt.getInstancia().cargarTodo();
-                    new VentanaLogin(null).setVisible(true);
+                    VentanaInicio ventana = new VentanaInicio();
+                    ventana.setVisible(true);
                 } catch (RuntimeException ex) {
                     ManejadorErrores.mostrar(null, ex);
                 }
